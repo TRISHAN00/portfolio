@@ -2,49 +2,54 @@ import "swiper/css";
 import { Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
-// Define a consistent base path if needed
-const ASSET_PATH = "/src/assets/clients";
+import gmq from "@/assets/clients/gmq-au-logo.webp";
+import omeraGasOne from "@/assets/clients/omera-gasone-logo.svg";
+import runRise from "@/assets/clients/runrise-nation.png";
+import theMuslin from "@/assets/clients/themuslin-logo.svg";
+import tripleApp from "@/assets/clients/triple-appar-logo.svg";
+import tropicalHome from "@/assets/clients/tropical-homes-logo.svg";
+import vapeDream from "@/assets/clients/vapedreamhub.png";
 
 export const CLIENT_PROJECTS = [
   {
     name: "RunRise Nation",
-    logo: `${ASSET_PATH}/runrise-nation.png`,
+    logo: runRise,
     contribution: "Full-stack e-commerce & Admin Dashboard (MERN Stack)",
     isBgWhite: false,
   },
   {
     name: "Omera Gas One",
-    logo: `${ASSET_PATH}/omera-gasone-logo.svg`,
+    logo: omeraGasOne,
     contribution: "React Frontend & Yii2 CMS API Integration",
     isBgWhite: false,
   },
   {
     name: "Tropical Homes",
-    logo: `${ASSET_PATH}/tropical-homes-logo.svg`,
+    logo: tropicalHome,
     contribution: "Next.js Development (Collaborative Project)",
     isBgWhite: false,
   },
   {
     name: "The Muslin BD",
-    logo: `${ASSET_PATH}/themuslin-logo.svg`,
+    logo: theMuslin,
     contribution: "UI Development: Bootstrap HTML Template Design",
     isBgWhite: true,
   },
   {
     name: "Triple Apparels",
-    logo: `${ASSET_PATH}/triple-appar-logo.svg`,
-    contribution: "React Frontend & Yii2 CMS API Integration",
+    logo: tripleApp,
+    contribution: "React Frontend & Yii2 CMS  Integration",
     isBgWhite: false,
   },
   {
     name: "Vape Dream Hub",
-    logo: `${ASSET_PATH}/vapedreamhub.png`,
+    logo: vapeDream,
     contribution: "Full Custom WooCommerce & WordPress Development",
     isBgWhite: true,
   },
   {
     name: "GMQ Global Australia",
-    logo: `${ASSET_PATH}/gmq-au-logo.webp`,
+    logo: gmq,
     contribution: "Next.js Development & AWS Deployment",
     isBgWhite: true,
   },
