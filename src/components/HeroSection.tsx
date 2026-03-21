@@ -8,6 +8,10 @@ import {
   Phone,
 } from "lucide-react";
 
+import algomindz from "@/assets/company-logo/algomindz.png";
+import codemanbd from "@/assets/company-logo/codemanbd.png";
+import dcastalia from "@/assets/company-logo/dcastalia.png";
+
 const HeroSection = () => {
   const startYear = 2023;
   const currentYear = new Date().getFullYear();
@@ -112,7 +116,7 @@ const HeroSection = () => {
               <div className="space-y-4">
                 {[
                   {
-                    icon: "/src/assets/company-logo/algomindz.png",
+                    icon: algomindz,
                     role: "WordPress / Full Stack Developer",
                     company: "Algomindz",
                     period: "Jan 2026 - Present",
@@ -120,7 +124,7 @@ const HeroSection = () => {
                     url: "https://algomindz.com", // Add your links here
                   },
                   {
-                    icon: "/src/assets/company-logo/codemanbd.png",
+                    icon: codemanbd,
                     role: "WordPress / Full Stack Developer",
                     company: "WebBattalion (CodemanBD)",
                     period: "Mar 2025 - Present",
@@ -128,7 +132,7 @@ const HeroSection = () => {
                     url: "https://codemanbd.com",
                   },
                   {
-                    icon: "/src/assets/company-logo/dcastalia.png",
+                    icon: dcastalia,
                     role: "Web Developer",
                     company: "Dcastalia Limited",
                     period: "Apr 2023 - Jan 2025",
@@ -136,7 +140,7 @@ const HeroSection = () => {
                     url: "https://dcastalia.com",
                   },
                   {
-                    icon: "/src/assets/company-logo/dcastalia.png",
+                    icon: dcastalia,
                     role: "Web Developer Intern",
                     company: "Dcastalia Limited",
                     period: "Jan 2023 - Apr 2023",

@@ -1,40 +1,78 @@
 const skills = [
-  { name: 'HTML', details: 'html5, jsx', level: 90, label: 'Advanced' },
-  { name: 'CSS', details: 'CSS3, SASS, Bootstrap, styled-components, Tailwind', level: 88, label: 'Advanced' },
-  { name: 'Vanilla JavaScript', details: '', level: 65, label: 'Intermediate' },
-  { name: 'TypeScript', details: '', level: 50, label: 'Intermediate' },
-  { name: 'React.js', details: 'Redux, Redux-toolkit', level: 70, label: 'Intermediate' },
-  { name: 'Next.js', details: 'SSR, Redux-toolkit', level: 68, label: 'Intermediate' },
-  { name: 'XD/Figma', details: '', level: 30, label: 'Basic' },
-  { name: 'IDEs', details: 'WebStorm, Visual Studio Code', level: 72, label: 'Intermediate' },
-  { name: 'OS', details: 'macOS, Windows', level: 70, label: 'Intermediate' },
+  { name: "HTML", details: "html5, jsx", level: 90, label: "Advanced" },
+  {
+    name: "CSS",
+    details: "CSS3, SASS, Bootstrap, styled-components, Tailwind",
+    level: 88,
+    label: "Advanced",
+  },
+  { name: "Vanilla JavaScript", details: "", level: 65, label: "Intermediate" },
+  { name: "TypeScript", details: "", level: 30, label: "Basic" },
+  {
+    name: "React.js",
+    details: "Redux, Redux-toolkit",
+    level: 70,
+    label: "Intermediate",
+  },
+  { name: "Redux", details: "", level: 50, label: "Intermediate" },
+  {
+    name: "Next.js",
+    details: "SSR, Redux-toolkit",
+    level: 68,
+    label: "Advanced",
+  },
+  {
+    name: "WordPress",
+    details: "Custom Theme Development | Elementor Widget Development",
+    level: 80,
+    label: "Advanced",
+  },
+  { name: "XD/Figma", details: "", level: 30, label: "Basic" },
+  {
+    name: "IDEs",
+    details: "WebStorm, Visual Studio Code",
+    level: 72,
+    label: "Intermediate",
+  },
+  { name: "OS", details: "macOS, Windows", level: 70, label: "Intermediate" },
 ];
 
 const learning = [
-  { name: 'Nest.js', details: '', level: 25, label: 'Basic' },
-  { name: 'PostgreSQL', details: '', level: 25, label: 'Basic' },
+  { name: "Node JS", details: "", level: 25, label: "Basic" },
+
+  { name: "PostgreSQL", details: "", level: 25, label: "Basic" },
 ];
 
 const getLabelColor = (label: string) => {
   switch (label) {
-    case 'Advanced':
-      return 'bg-accent text-accent-foreground';
-    case 'Intermediate':
-      return 'bg-accent/80 text-accent-foreground';
+    case "Advanced":
+      return "bg-accent text-accent-foreground";
+    case "Intermediate":
+      return "bg-accent/80 text-accent-foreground";
     default:
-      return 'bg-accent/60 text-accent-foreground';
+      return "bg-accent/60 text-accent-foreground";
   }
 };
 
-const SkillBar = ({ skill, index }: { skill: typeof skills[0]; index: number }) => (
+const SkillBar = ({
+  skill,
+  index,
+}: {
+  skill: (typeof skills)[0];
+  index: number;
+}) => (
   <div
     className="animate-fade-up"
     style={{ animationDelay: `${(index + 1) * 80}ms` }}
   >
     <div className="mb-3">
-      <span className="text-sm font-semibold text-foreground">{skill.name}</span>
+      <span className="text-sm font-semibold text-foreground">
+        {skill.name}
+      </span>
       {skill.details && (
-        <span className="text-xs text-muted-foreground ml-1.5">({skill.details})</span>
+        <span className="text-xs text-muted-foreground ml-1.5">
+          ({skill.details})
+        </span>
       )}
     </div>
     <div className="relative h-[6px] w-full rounded-full bg-muted">
@@ -44,10 +82,7 @@ const SkillBar = ({ skill, index }: { skill: typeof skills[0]; index: number }) 
         style={{ width: `${skill.level}%` }}
       />
       {/* Label badge floating on bar */}
-      <div
-        className="absolute -top-[13px]"
-        style={{ left: `${skill.level}%` }}
-      >
+      <div className="absolute -top-[13px]" style={{ left: `${skill.level}%` }}>
         <span
           className={`relative -translate-x-1/2 inline-flex items-center px-4 py-1 text-[11px] font-bold tracking-wide uppercase rounded-full shadow-md whitespace-nowrap ${getLabelColor(skill.label)}`}
         >
@@ -78,7 +113,11 @@ const SkillsSection = () => {
 
         <div className="space-y-8">
           {learning.map((skill, i) => (
-            <SkillBar key={skill.name} skill={skill} index={i + skills.length} />
+            <SkillBar
+              key={skill.name}
+              skill={skill}
+              index={i + skills.length}
+            />
           ))}
         </div>
       </div>

@@ -70,7 +70,7 @@ const Footer = () => {
 
         <div className="mt-8 pt-6 border-t border-background/10 text-center">
           <p className="text-xs text-background/50">
-            © 2025 Trishan Saha. All rights reserved.
+            © {new Date().getFullYear()} Trishan Saha. All rights reserved.
           </p>
         </div>
       </div>
